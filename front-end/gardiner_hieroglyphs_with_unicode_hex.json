@@ -1,0 +1,258 @@
+[
+  {
+    "gardiner_num": "A1",
+    "hieroglyph": "𓀀",
+    "description": "Seated man",
+    "details": "Det. of man, names; Pronoun1st sing. i, wi, ink, kwi. “I,” “me,” “my.”",
+    "is_priority": true,
+    "unicode_hex": "13000"
+  },
+  {
+    "gardiner_num": "A2",
+    "hieroglyph": "𓀁",
+    "description": "Man with hand to mouth",
+    "details": "Det. of eat, drink, speak, think.",
+    "is_priority": true,
+    "unicode_hex": "13001"
+  },
+  {
+    "gardiner_num": "Aa1",
+    "hieroglyph": "𓐍",
+    "description": "Placenta?",
+    "details": "Phono. ḫ.",
+    "is_priority": true,
+    "unicode_hex": "1340"
+  },
+  {
+    "gardiner_num": "B1",
+    "hieroglyph": "𓁐",
+    "description": "Seated Woman",
+    "details": "Det. woman, name. Sometimes for A1 1st sing. pronoun – i",
+    "is_priority": true,
+    "unicode_hex": "13050"
+  },
+  {
+    "gardiner_num": "D2",
+    "hieroglyph": "𓁷",
+    "description": "Face",
+    "details": "Phon. ḥr. Ideo. for ḥr “face.”",
+    "is_priority": true,
+    "unicode_hex": "13077"
+  },
+  {
+    "gardiner_num": "D4",
+    "hieroglyph": "𓁹",
+    "description": "Eye",
+    "details": "Phono. iri “to do, make.” Ideo. for irt “eye.”",
+    "is_priority": true,
+    "unicode_hex": "13079"
+  },
+  {
+    "gardiner_num": "D21",
+    "hieroglyph": "𓂋",
+    "description": "Mouth",
+    "details": "Phon. r. Ideo. for r “mouth.”",
+    "is_priority": true,
+    "unicode_hex": "1308"
+  },
+  {
+    "gardiner_num": "D21",
+    "hieroglyph": "𓂝",
+    "description": "Arm",
+    "details": "Phono. ʿ. Ideo. ʿ “arm, hand.”",
+    "is_priority": true,
+    "unicode_hex": "1309"
+  },
+  {
+    "gardiner_num": "D37",
+    "hieroglyph": "𓂞",
+    "description": "Arm holding sign X8",
+    "details": "Phono. di in rdi “give.”",
+    "is_priority": true,
+    "unicode_hex": "1309"
+  },
+  {
+    "gardiner_num": "D46",
+    "hieroglyph": "𓂧",
+    "description": "Hand",
+    "details": "Phono. d. Ideo. for ḏrt “hand.”",
+    "is_priority": true,
+    "unicode_hex": "1307"
+  },
+  {
+    "gardiner_num": "D54",
+    "hieroglyph": "𓂻",
+    "description": "Legs walking",
+    "details": "Phono. iw in iwi “come.” Det. for motion.",
+    "is_priority": true,
+    "unicode_hex": "130"
+  },
+  {
+    "gardiner_num": "D58",
+    "hieroglyph": "𓃀",
+    "description": "Foot",
+    "details": "Phono. b. Ideo. for bw “place.”",
+    "is_priority": true,
+    "unicode_hex": "1300"
+  },
+  {
+    "gardiner_num": "G1",
+    "hieroglyph": "𓄿",
+    "description": "Vulture",
+    "details": "Phono. 3. In 3 “vulture.’",
+    "is_priority": true,
+    "unicode_hex": "1313"
+  },
+  {
+    "gardiner_num": "G4",
+    "hieroglyph": "𓅂",
+    "description": "Buzzard",
+    "details": "Phono. tyw.",
+    "is_priority": true,
+    "unicode_hex": "13142"
+  },
+  {
+    "gardiner_num": "G17",
+    "hieroglyph": "𓅓",
+    "description": "Owl",
+    "details": "Phono. m.",
+    "is_priority": true,
+    "unicode_hex": "13153"
+  },
+  {
+    "gardiner_num": "G36",
+    "hieroglyph": "𓅨",
+    "description": "Swallow",
+    "details": "Phono. wr. In wr “great.”",
+    "is_priority": true,
+    "unicode_hex": "13168"
+  },
+  {
+    "gardiner_num": "G37",
+    "hieroglyph": "𓅪",
+    "description": "Sparrow",
+    "details": "Det. in nḏs “small,” bin “bad.”",
+    "is_priority": true,
+    "unicode_hex": "1316"
+  },
+  {
+    "gardiner_num": "G43",
+    "hieroglyph": "𓅱",
+    "description": "Quail chick, var. Z7",
+    "details": "Phono. w.",
+    "is_priority": true,
+    "unicode_hex": "13171"
+  },
+  {
+    "gardiner_num": "I9",
+    "hieroglyph": "𓆑",
+    "description": "Horned viper",
+    "details": "Phono. f. Det. in it “father.”",
+    "is_priority": true,
+    "unicode_hex": "13191"
+  },
+  {
+    "gardiner_num": "M17",
+    "hieroglyph": "𓇋",
+    "description": "Reed leaf",
+    "details": "Phono. i. Phono. y, when doubled.",
+    "is_priority": true,
+    "unicode_hex": "131"
+  },
+  {
+    "gardiner_num": "N29",
+    "hieroglyph": "𓈎",
+    "description": "Sandy slope",
+    "details": "Phono. q.",
+    "is_priority": true,
+    "unicode_hex": "1320"
+  },
+  {
+    "gardiner_num": "N35",
+    "hieroglyph": "𓈖",
+    "description": "Water ripple",
+    "details": "Phono. n.",
+    "is_priority": true,
+    "unicode_hex": "13216"
+  },
+  {
+    "gardiner_num": "N37",
+    "hieroglyph": "𓈙",
+    "description": "Pool",
+    "details": "Phono. š. In š “pool.”",
+    "is_priority": true,
+    "unicode_hex": "13219"
+  },
+  {
+    "gardiner_num": "O4",
+    "hieroglyph": "𓉔",
+    "description": "Reed shelter",
+    "details": "Phono. h.",
+    "is_priority": true,
+    "unicode_hex": "13254"
+  },
+  {
+    "gardiner_num": "O34",
+    "hieroglyph": "𓊃",
+    "description": "Door bolt",
+    "details": "Phono. s. In s “bolt.”",
+    "is_priority": true,
+    "unicode_hex": "13283"
+  },
+  {
+    "gardiner_num": "Q3",
+    "hieroglyph": "𓊪",
+    "description": "Stool",
+    "details": "Phono. p.",
+    "is_priority": true,
+    "unicode_hex": "132"
+  },
+  {
+    "gardiner_num": "S29",
+    "hieroglyph": "𓋴",
+    "description": "Folded cloth",
+    "details": "Phono. s. In ʿnḫ.(w) (w)ḏ3 snb “may he live, be prosperous, be healthy.” (L.P.H.)",
+    "is_priority": true,
+    "unicode_hex": "1324"
+  },
+  {
+    "gardiner_num": "V13",
+    "hieroglyph": "𓍿",
+    "description": "Tethering rope",
+    "details": "Phono. ṯ.",
+    "is_priority": true,
+    "unicode_hex": "1337"
+  },
+  {
+    "gardiner_num": "V28",
+    "hieroglyph": "𓎛",
+    "description": "Wick",
+    "details": "Phono. ḥ.",
+    "is_priority": true,
+    "unicode_hex": "1339"
+  },
+  {
+    "gardiner_num": "V31",
+    "hieroglyph": "𓎡",
+    "description": "Basket with handle",
+    "details": "Phono k.",
+    "is_priority": true,
+    "unicode_hex": "1331"
+  },
+  {
+    "gardiner_num": "X1",
+    "hieroglyph": "𓏏",
+    "description": "Small bread loaf",
+    "details": "Phono. t. Ideo. in t “bread.”",
+    "is_priority": true,
+    "unicode_hex": "133"
+  },
+  {
+    "gardiner_num": "Y1",
+    "hieroglyph": "𓏛",
+    "description": "Papyrus scroll",
+    "details": "Phono. mḏ3t. Ideo. in mḏ3t “paypyrus roll, book.” Det. in rḫ “know.”",
+    "is_priority": true,
+    "unicode_hex": "133"
+  }
+]

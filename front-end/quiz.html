@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Hieroglyph Practice – Quiz</title>
+  <meta name="glyph-json" content="gardiner_hieroglyphs_with_unicode_hex.json" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Libre+Baskerville:wght@400;700&display=swap');
+
+    body {
+      font-family: 'Libre Baskerville', serif;
+      background: url('https://manchesterlibrary.org/wp-content/uploads/2023/01/753672-cool-egyptian-hieroglyphics-wallpaper-2949x1961-tablet-1024x681.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      padding: 8px;
+      color: #3b2f2f;
+      text-align: center;
+    }
+
+    h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 48px;
+      color: #5a3d1e;
+      margin-top: 0;
+      margin-bottom: 10px;
+      text-shadow:
+        0 0 10px rgba(255,255,255,0.95),
+        0 0 20px rgba(255,255,255,0.75);
+    }
+
+    #page-layout {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      max-width: 1200px;
+      margin: auto;
+      margin-top: 20px;
+    }
+
+    .egypt-card {
+      background: rgba(255, 250, 230, 0.9);
+      border: 3px solid #a67c37;
+      border-radius: 14px;
+      padding: 20px;
+      width: 350px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+      text-align: left;
+    }
+
+    #draw-area {
+      border: 4px solid #a67c37;
+      background: rgba(255, 248, 220, 0.9);
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    }
+
+    button {
+      background: linear-gradient(to bottom, #c99a3d, #ad7b23);
+      color: #fff8e7;
+      padding: 10px 18px;
+      margin: 6px;
+      border: 2px solid #7c5517;
+      border-radius: 8px;
+      font-size: 15px;
+      font-family: 'Cinzel', serif;
+      transition: 0.2s;
+      cursor: pointer;
+    }
+    button:hover {
+      transform: scale(1.05);
+      background: linear-gradient(to bottom, #e6b95e, #c49b31);
+    }
+
+#correct-glyph {
+  font-size: 120px;   /* ← adjust size here */
+  display: block;
+  margin: 10px 0;
+  text-align: center;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.25);
+}
+
+  </style>
+</head>
+<body>
+
+<h1>Hieroglyph Quiz</h1>
+
+<div id="page-layout">
+
+  <!-- LEFT: Canvas -->
+  <div>
+    <canvas id="draw-area" width="500" height="500"></canvas>
+    <div>
+      <button id="clear-btn">Clear</button>
+      <button id="undo-btn">Undo</button>
+    </div>
+    <button onclick="window.location.href='index.html'">Back to Drawing</button>
+  </div>
+
+  <!-- RIGHT: Quiz -->
+  <div class="egypt-card">
+    <h2>Quiz</h2>
+
+    <p><strong>Prompt:</strong></p>
+    <p id="question-desc">(description)</p>
+    <p id="question-details">(details)</p>
+
+    <button id="next-question-btn">Next Question</button>
+    <button id="show-answer-btn">Show Answer</button>
+
+    <div id="answer-area" style="display:none;">
+      <p><strong>Correct glyph:</strong></p>
+      <span id="correct-glyph"></span>
+      <p id="glyph-meta"></p>
+    </div>
+  </div>
+
+</div>
+
+<script src="quiz.js"></script>
+</body>
+</html>

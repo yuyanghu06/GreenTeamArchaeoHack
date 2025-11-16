@@ -1,0 +1,9 @@
+[
+  { "image": "class_images/animal.jpg", "label": "Class 0" },
+    { "image": "class_images/bird.jpg", "label": "Class 1" },
+    { "image": "class_images/body_part.jpg", "label": "Class 2" },
+    { "image": "class_images/geometric.jpg", "label": "Class 3" },
+    { "image": "class_images/human.jpg", "label": "Class 4" },
+    { "image": "class_images/object.jpg", "label": "Class 5" },
+    { "image": "class_images/planet_nature.jpg", "label": "Class 6" }
+]
