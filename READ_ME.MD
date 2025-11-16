@@ -9,6 +9,8 @@ We fine tuned 2 EfficentNet B0 1k V1 models for hieroglyph classifcation, both t
 
 Packages required for training and running are included in model_training/requirementsTrainer.txt, built in a Python 3.11.9 environment 
 
+Install all packages by running pip install -r model_training/requirementsTrainer.txt 
+
 Run the program using: python backend\server.py
 
 Links to Datasets:
